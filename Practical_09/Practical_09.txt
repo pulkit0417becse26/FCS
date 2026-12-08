@@ -1,0 +1,38 @@
+	To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+Learning Outcomes
+By the end of this lab, students will be able to:
+	Create and configure a remote repository on GitHub using the web interface.
+	Link a local Git repository to a remote tracking server using git remote add.
+	Publish local commits to a remote branch using git push and set upstream tracking with -u.
+	Clone a remote repository to create a local working copy using git clone.
+	Synchronize local branches with remote updates using git fetch and git pull.
+	Inspect and manage remote connections using git remote -v.
+Prerequisites & Authentication Note
+Before starting, ensure you have:
+	Installed Git on your local machine.
+	A GitHub Account (sign up at github.com).
+	Authentication Setup: GitHub requires either an SSH Key or a Personal Access Token (PAT) for authentication over HTTPS when executing git push.
+Procedure :
+Creating a Remote Repository on GitHub:GitHub Setup.
+Create an empty target repository on GitHub's web interface to host your project code.
+	Log in to GitHub and click the + icon in the upper-right corner → Select New repository.
+	Set Repository name: github-sync-demo.
+	Choose Public or Private.
+	Uncheck "Add a README file", "Add .gitignore", and "Choose a license" (keeping the remote repository completely empty allows clean initial syncing).
+	Click Create repository.
+	Copy the provided HTTPS or SSH repository URL (e.g., [https://github.com/username/github-sync-demo.git](https://github.com/username/github-sync-demo.git)).
+Creating and Linking Local Repository:Local Initialization.
+Initialize a local directory, commit sample files, and bind the local repository to your new GitHub remote.
+mkdir ~/github-sync-demo
+cd ~/github-sync-demo
+# Initialize local Git repository
+git init
+echo "# GitHub Synchronization Lab" > README.md
+echo "console.log('Sync complete!');" > index.js
+
+git add .
+git commit -m "feat: Initial project setup"
+
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/github-sync-demo.git
+git remote -v
