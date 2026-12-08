@@ -1,0 +1,54 @@
+Experiment No. 11
+
+Aim
+To perform basic Linux file and directory operations using the Ubuntu operating system running in a virtual machine.
+Introduction
+A Virtual Machine (VM) is a software-based computer that runs on a physical computer using virtualization technology.
+Ubuntu is a Linux-based operating system that provides a command-line interface to perform various file and directory operations.
+In this experiment, basic Linux commands are executed using the Ubuntu terminal to manage files, check file information, modify timestamps and manage directories.
+________________________________________
+Procedure
+Step 1: Open Ubuntu Terminal
+1.	Start the Ubuntu virtual machine.
+2.	Open the Terminal application.
+3.	The terminal displays the current username and working directory.
+Step 2: Create a File and Set Its Timestamp
+Execute the following command:
+touch -o -t 200001181025.16 g9.txt
+Purpose: Creates a file named g9.txt and applies the specified timestamp using the touch command.
+Step 3: Display File Information
+Execute:
+stat g9.txt
+Purpose: Displays detailed information about the file, including its size, permissions, inode number, access time, modification time and change time.
+Step 4: Modify the File Timestamp
+Execute:
+touch -m -t 200001181025.16 g9.txt
+Purpose: Changes the modification timestamp of the file.
+Step 5: Verify File Information Again
+Execute:
+stat g9.txt
+Purpose: Checks the file information again after modifying its timestamp.
+Step 6: Remove the File
+Execute:
+rm g9.txt
+Purpose: Deletes the file named g9.txt from the current directory.
+Step 7: List Directory Contents
+Execute:
+ls
+Purpose: Displays the files and directories present in the current working directory.
+Step 8: Navigate to the Home Directory
+Execute:
+cd
+Purpose: Moves the terminal from the current directory to the user's home directory.
+Step 9: Display Home Directory Contents
+Execute:
+ls
+Purpose: Displays the folders and files available in the home directory, such as Desktop, Documents, Downloads, Music and Pictures.
+Step 10: Remove the Directory
+Execute:
+rmdir g9
+Purpose: Removes the empty directory named g9.
+Step 11: Verify Directory Removal
+Execute:
+ls
+Purpose: Verifies that the directory g9 has been removed successfully.
